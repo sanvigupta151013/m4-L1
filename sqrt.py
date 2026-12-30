@@ -10,3 +10,4 @@ for i in square:
         print("Even number:", i)
     else:
         print("Odd number:", i)
+
